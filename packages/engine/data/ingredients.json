@@ -7,6 +7,14 @@
     "unit": "mg"
   },
   {
+    "id": "acetyl-carnitine",
+    "name": {
+      "en": "Acetyl-ʟ‑carnitine",
+      "fr": "Acétyl‑ʟ‑carnitine"
+    },
+    "unit": "mg"
+  },
+  {
     "id": "acetyl-carnitine-hydrochloride",
     "name": {
       "en": "Acetyl‒ʟ‒carnitine hydrochloride",
@@ -49,13 +57,6 @@
     "name": {
       "en": "alpha-Linolenic acid",
       "fr": "Acide alpha-linolénique"
-    },
-    "unit": "mg"
-  },
-  {
-    "id": "alpha-linolenic-acid-omega-3-fatty-acids",
-    "name": {
-      "en": "alpha‑Linolenic acid omega‑3 fatty acids"
     },
     "unit": "mg"
   },
@@ -934,10 +935,10 @@
     "unit": "mg"
   },
   {
-    "id": "devil-s-claw-secondary-tuber",
+    "id": "devil-s-claw-secondary-root-tuber",
     "name": {
-      "en": "Devil’s claw secondary tuber",
-      "fr": "Tubercule secondaire de griffe du diable"
+      "en": "Devil’s claw secondary root tuber",
+      "fr": "Tubercule secondaire de racine de griffe du diable"
     },
     "unit": "mg"
   },
@@ -1472,13 +1473,6 @@
     "unit": "mg"
   },
   {
-    "id": "hydrolyzed-alpha-lactalbumin",
-    "name": {
-      "en": "Hydrolyzed alpha-lactalbumin"
-    },
-    "unit": "mg"
-  },
-  {
     "id": "hydrolyzed-collagen-type-i-6-elastin",
     "name": {
       "en": "Hydrolyzed collagen—type I, 6% elastin",
@@ -1994,6 +1988,14 @@
     "unit": "mg"
   },
   {
+    "id": "oat-fibre-extract-22-beta-glucans",
+    "name": {
+      "en": "Oat fibre extract, 22% beta-glucans",
+      "fr": "Extrait de fibre d’avoine, 22 % de bêta-glucanes"
+    },
+    "unit": "mg"
+  },
+  {
     "id": "odourless-garlic-bulb",
     "name": {
       "en": "Odourless garlic bulb",
@@ -2061,13 +2063,6 @@
       "en": "of Haematococcus pluvialis"
     },
     "unit": "mcg"
-  },
-  {
-    "id": "oleic-acid",
-    "name": {
-      "en": "Oleic acid"
-    },
-    "unit": "mg"
   },
   {
     "id": "olive-leaf-extract-20-oleuropein",
@@ -2908,7 +2903,8 @@
   {
     "id": "schizandra-fruit-extract-9-schisandrins",
     "name": {
-      "en": "Schizandra fruit extract, 9% schisandrins"
+      "en": "Schizandra fruit extract, 9% schisandrins",
+      "fr": "Extrait de fruit de Schisandra chinensis, 9 % de schisandrines"
     },
     "unit": "mg"
   },
@@ -3317,6 +3313,13 @@
     "unit": "mcg"
   },
   {
+    "id": "whey-protein-concentrate",
+    "name": {
+      "en": "Whey protein concentrate"
+    },
+    "unit": "mg"
+  },
+  {
     "id": "white-willow-bark",
     "name": {
       "en": "White willow bark",
@@ -3377,10 +3380,10 @@
     "unit": "mg"
   },
   {
-    "id": "wild-harvested-saw-palmetto-fruit-extract-95-purified",
+    "id": "wild-harvested-saw-palmetto-fruit-8-12-1-extract-95-fatty-acids",
     "name": {
-      "en": "Wild-harvested saw palmetto fruit extract, 95% purified",
-      "fr": "Extrait de fruit de chou palmiste de cueillette sauvage, purifié à 95 %"
+      "en": "Wild-harvested saw palmetto fruit 8–12:1 extract, 95% fatty acids",
+      "fr": "Extrait 8–12:1 de fruit de chou palmiste sauvage, 95 % d’acides gras"
     },
     "unit": "mg"
   },
