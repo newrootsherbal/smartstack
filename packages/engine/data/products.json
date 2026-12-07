@@ -669,7 +669,7 @@
     "id": "amino-mix",
     "sku": "1167",
     "upc": "628747111676",
-    "npn": "80023663",
+    "npn": "80151131",
     "kind": "nhp",
     "brand": "New Roots Herbal",
     "name": {
@@ -690,10 +690,10 @@
     "unitsPerDose": 3,
     "unitLabel": "tablet",
     "status": "draft",
-    "labelVersion": "R2",
+    "labelVersion": "R4",
     "ingredients": [
       {
-        "ingredientId": "hydrolyzed-alpha-lactalbumin",
+        "ingredientId": "whey-protein-concentrate",
         "amountPerDose": 850
       },
       {
@@ -3902,7 +3902,7 @@
     "unitsPerDose": 2,
     "unitLabel": "softgel",
     "status": "draft",
-    "labelVersion": "R5",
+    "labelVersion": "R6",
     "ingredients": [
       {
         "ingredientId": "guggul-gum-resin-extract-3-5-guggulsterone",
@@ -3911,6 +3911,10 @@
       {
         "ingredientId": "free-plant-sterols",
         "amountPerDose": 200
+      },
+      {
+        "ingredientId": "oat-fibre-extract-22-beta-glucans",
+        "amountPerDose": 150
       },
       {
         "ingredientId": "red-yeast-rice-extract-0-5-lovastatin",
@@ -4460,6 +4464,69 @@
       }
     ],
     "sourceUrl": "https://newrootsherbal.com/shop/co-enzyme-q10-100-mg",
+    "reviewStatus": "unreviewed",
+    "lastReviewed": null,
+    "reviewedBy": null
+  },
+  {
+    "id": "coenzyme-q10-100mg-softgels",
+    "sku": "3235",
+    "upc": "628747132350",
+    "npn": "80126332",
+    "kind": "nhp",
+    "brand": "New Roots Herbal",
+    "name": {
+      "en": "Co-Enzyme Q10 · 100 mg Softgels",
+      "fr": "Co-Enzyme Q10 · 100 mg Gélules"
+    },
+    "shortName": {
+      "en": "Co-Enzyme Q10",
+      "fr": "Co-Enzyme Q10"
+    },
+    "subtitle": {
+      "en": "Enhanced Absorption",
+      "fr": "Absorption accrue"
+    },
+    "form": "softgel",
+    "servingSize": "1 softgel",
+    "dosesPerDayDefault": 1,
+    "unitsPerDose": 2,
+    "unitLabel": "softgel",
+    "status": "draft",
+    "labelVersion": "R3",
+    "ingredients": [
+      {
+        "ingredientId": "coenzyme-q10",
+        "amountPerDose": 100
+      }
+    ],
+    "variants": [
+      {
+        "sku": "3235",
+        "upc": "628747132350",
+        "size": {
+          "en": "60",
+          "fr": "60"
+        },
+        "format": {
+          "en": "Softgels",
+          "fr": "Gélules"
+        }
+      },
+      {
+        "sku": "3616",
+        "upc": "628747136167",
+        "size": {
+          "en": "125",
+          "fr": "125"
+        },
+        "format": {
+          "en": "Softgels",
+          "fr": "Gélules"
+        }
+      }
+    ],
+    "sourceUrl": "https://newrootsherbal.com/shop/coenzyme-q10-100mg-softgels",
     "reviewStatus": "unreviewed",
     "lastReviewed": null,
     "reviewedBy": null
@@ -5109,8 +5176,8 @@
       "fr": "Cordyceps Militaris"
     },
     "subtitle": {
-      "en": "Hot-Water Extract · 20% beta‑Glucans from 40% Polysaccharides · 400 mg",
-      "fr": "Extrait à l’eau chaude · 20 % de bêta-glucanes de 40 % de polysaccharides · 400 mg"
+      "en": "Hot-Water Extract · 14% beta‑Glucans from 40% Polysaccharides · 400 mg",
+      "fr": "Extrait à l’eau chaude · 14 % de bêta-glucanes de 40 % de polysaccharides · 400 mg"
     },
     "form": "capsule",
     "servingSize": "1 capsule",
@@ -5118,7 +5185,7 @@
     "unitsPerDose": 1,
     "unitLabel": "capsule",
     "status": "draft",
-    "labelVersion": "R1",
+    "labelVersion": "R2",
     "ingredients": [
       {
         "ingredientId": "cordyceps-mushroom-fruiting-body-extract",
@@ -5742,7 +5809,7 @@
     "labelVersion": "R2",
     "ingredients": [
       {
-        "ingredientId": "devil-s-claw-secondary-tuber",
+        "ingredientId": "devil-s-claw-secondary-root-tuber",
         "amountPerDose": 525
       }
     ],
@@ -6306,6 +6373,62 @@
     "reviewedBy": null
   },
   {
+    "id": "estro-equilibria",
+    "sku": "3675",
+    "upc": "628747136754",
+    "npn": "80149124",
+    "kind": "nhp",
+    "brand": "New Roots Herbal",
+    "name": {
+      "en": "Estro Equilibria",
+      "fr": "Estro Equilibria"
+    },
+    "shortName": {
+      "en": "Estro Equilibria",
+      "fr": "Estro Equilibria"
+    },
+    "form": "capsule",
+    "servingSize": "1 capsule",
+    "dosesPerDayDefault": 1,
+    "unitsPerDose": 1,
+    "unitLabel": "capsule",
+    "status": "draft",
+    "labelVersion": "R1",
+    "ingredients": [
+      {
+        "ingredientId": "calcium",
+        "amountPerDose": 300
+      },
+      {
+        "ingredientId": "schizandra-fruit-extract-9-schisandrins",
+        "amountPerDose": 150
+      }
+    ],
+    "variants": [
+      {
+        "sku": "3675",
+        "upc": "628747136754",
+        "size": {
+          "en": "30 capsules",
+          "fr": "30 capsules"
+        },
+        "format": {
+          "en": "Vegetable Capsules",
+          "fr": "Capsules végétales"
+        }
+      }
+    ],
+    "ruleOverrides": {
+      "disable": [
+        "rule-calcium-evening"
+      ]
+    },
+    "sourceUrl": "https://newrootsherbal.com/shop/estro-equilibria",
+    "reviewStatus": "unreviewed",
+    "lastReviewed": null,
+    "reviewedBy": null
+  },
+  {
     "id": "eucalyptus-essential-oil",
     "sku": "2138",
     "upc": "628747221382",
@@ -6693,7 +6816,7 @@
     "id": "femina-flora-oral-55-billion",
     "sku": "2168",
     "upc": "628747121682",
-    "npn": "80116921",
+    "npn": "80135991",
     "kind": "nhp",
     "brand": "New Roots Herbal",
     "name": {
@@ -7138,21 +7261,8 @@
     "unitsPerDose": 2,
     "unitLabel": "softgel",
     "status": "draft",
-    "labelVersion": "R4",
-    "ingredients": [
-      {
-        "ingredientId": "alpha-linolenic-acid-omega-3-fatty-acids",
-        "amountPerDose": 550
-      },
-      {
-        "ingredientId": "oleic-acid",
-        "amountPerDose": 184
-      },
-      {
-        "ingredientId": "linoleic-acid",
-        "amountPerDose": 174
-      }
-    ],
+    "labelVersion": "R5",
+    "ingredients": [],
     "variants": [
       {
         "sku": "0590",
@@ -14007,6 +14117,77 @@
     "reviewedBy": null
   },
   {
+    "id": "nerve-serenity",
+    "sku": "3683",
+    "upc": "628747136839",
+    "npn": "80141557",
+    "kind": "nhp",
+    "brand": "New Roots Herbal",
+    "name": {
+      "en": "Nerve Serenity",
+      "fr": "Nerfs Sereins"
+    },
+    "shortName": {
+      "en": "Nerve Serenity",
+      "fr": "Nerfs Sereins"
+    },
+    "subtitle": {
+      "en": "Advanced Formula",
+      "fr": "Formule avancée"
+    },
+    "form": "capsule",
+    "servingSize": "1 capsule",
+    "dosesPerDayDefault": 2,
+    "unitsPerDose": 2,
+    "unitLabel": "capsule",
+    "status": "draft",
+    "labelVersion": "R1",
+    "ingredients": [
+      {
+        "ingredientId": "acetyl-carnitine",
+        "amountPerDose": 318.75
+      },
+      {
+        "ingredientId": "berberine",
+        "amountPerDose": 125
+      },
+      {
+        "ingredientId": "alpha-lipoic-acid",
+        "amountPerDose": 150
+      },
+      {
+        "ingredientId": "benfotiamine",
+        "amountPerDose": 112.5
+      },
+      {
+        "ingredientId": "vitamin-b1",
+        "amountPerDose": 64.125
+      },
+      {
+        "ingredientId": "vitamin-b12",
+        "amountPerDose": 250
+      }
+    ],
+    "variants": [
+      {
+        "sku": "3683",
+        "upc": "628747136839",
+        "size": {
+          "en": "120",
+          "fr": "120"
+        },
+        "format": {
+          "en": "Vegetable Capsules",
+          "fr": "Capsules végétales"
+        }
+      }
+    ],
+    "sourceUrl": "https://newrootsherbal.com/shop/nerve-serenity",
+    "reviewStatus": "unreviewed",
+    "lastReviewed": null,
+    "reviewedBy": null
+  },
+  {
     "id": "neuroperform",
     "sku": "3090",
     "upc": "628747130905",
@@ -18067,44 +18248,44 @@
     "reviewedBy": null
   },
   {
-    "id": "saw-palmetto",
-    "sku": "0717",
-    "upc": "628747107174",
-    "npn": "80020986",
+    "id": "saw-palmetto-320mg",
+    "sku": "3678",
+    "upc": "628747136785",
+    "npn": "80143996",
     "kind": "nhp",
     "brand": "New Roots Herbal",
     "name": {
-      "en": "Saw Palmetto",
-      "fr": "Chou Palmiste"
+      "en": "Saw Palmetto 320 mg",
+      "fr": "Chou Palmiste 320 mg"
     },
     "shortName": {
       "en": "Saw Palmetto",
       "fr": "Chou Palmiste"
     },
     "subtitle": {
-      "en": "95% Fatty Acids · 160 mg",
-      "fr": "95 % d’acides gras · 160 mg"
+      "en": "Double-Strength Extract · 95% Fatty Acids · 320 mg",
+      "fr": "Extrait à force double · 95 % d’acides gras · 320 mg"
     },
     "form": "softgel",
     "servingSize": "1 softgel",
-    "dosesPerDayDefault": 2,
+    "dosesPerDayDefault": 1,
     "unitsPerDose": 1,
     "unitLabel": "softgel",
     "status": "draft",
     "labelVersion": "R1",
     "ingredients": [
       {
-        "ingredientId": "wild-harvested-saw-palmetto-fruit-extract-95-purified",
-        "amountPerDose": 160
+        "ingredientId": "wild-harvested-saw-palmetto-fruit-8-12-1-extract-95-fatty-acids",
+        "amountPerDose": 320
       }
     ],
     "variants": [
       {
-        "sku": "0717",
-        "upc": "628747107174",
+        "sku": "3678",
+        "upc": "628747136785",
         "size": {
-          "en": "60",
-          "fr": "60"
+          "en": "30",
+          "fr": "30"
         },
         "format": {
           "en": "Softgels",
@@ -18112,7 +18293,7 @@
         }
       }
     ],
-    "sourceUrl": "https://newrootsherbal.com/shop/saw-palmetto",
+    "sourceUrl": "https://newrootsherbal.com/shop/saw-palmetto-320mg",
     "reviewStatus": "unreviewed",
     "lastReviewed": null,
     "reviewedBy": null
@@ -19839,6 +20020,65 @@
       }
     ],
     "sourceUrl": "https://newrootsherbal.com/shop/stevia-white-powder-concentrate",
+    "reviewStatus": "unreviewed",
+    "lastReviewed": null,
+    "reviewedBy": null
+  },
+  {
+    "id": "stop-smoking",
+    "sku": "3667",
+    "upc": "628747136679",
+    "npn": "80036947",
+    "kind": "nhp",
+    "brand": "New Roots Herbal",
+    "name": {
+      "en": "Stop Smoking",
+      "fr": "CigArrête"
+    },
+    "shortName": {
+      "en": "Stop Smoking",
+      "fr": "CigArrête"
+    },
+    "subtitle": {
+      "en": "Made with Organic Lobelia",
+      "fr": "Fait de lobélie biologique"
+    },
+    "form": "capsule",
+    "servingSize": "1 capsule",
+    "dosesPerDayDefault": 2,
+    "unitsPerDose": 2,
+    "unitLabel": "capsule",
+    "status": "draft",
+    "labelVersion": "R4",
+    "ingredients": [
+      {
+        "ingredientId": "organic-lobelia-herb-top",
+        "amountPerDose": 50
+      },
+      {
+        "ingredientId": "organic-plantain-leaf",
+        "amountPerDose": 500
+      },
+      {
+        "ingredientId": "organic-alfalfa-herb",
+        "amountPerDose": 100
+      }
+    ],
+    "variants": [
+      {
+        "sku": "3667",
+        "upc": "628747136679",
+        "size": {
+          "en": "100",
+          "fr": "100"
+        },
+        "format": {
+          "en": "Vegetable Capsules",
+          "fr": "Capsules végétales"
+        }
+      }
+    ],
+    "sourceUrl": "https://newrootsherbal.com/shop/stop-smoking",
     "reviewStatus": "unreviewed",
     "lastReviewed": null,
     "reviewedBy": null

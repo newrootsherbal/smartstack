@@ -468,8 +468,8 @@
     },
     "severity": "consideration",
     "explanation": {
-      "en": "Suggested use on the label: “Children 1–12 years: MIX POWDER WITH FOOD BEFORE INGESTING.”",
-      "fr": "Usage suggéré sur l’étiquette : « Enfants 1 à 12 ans : MÉLANGER LA POUDRE AVEC DE LA NOURRITURE AVANT D’INGÉRER. »"
+      "en": "Suggested use on the label: “Children 3–12 years: MIX POWDER WITH FOOD BEFORE INGESTING.”",
+      "fr": "Usage suggéré sur l’étiquette : « Enfants 3 à 12 ans : MÉLANGER LA POUDRE AVEC DE LA NOURRITURE AVANT D’INGÉRER. »"
     },
     "evidenceUrl": "https://newrootsherbal.com/shop/childrens-probiotic-10-billion",
     "reviewStatus": "unreviewed",
@@ -1550,6 +1550,22 @@
     "reviewedBy": null
   },
   {
+    "id": "rule-nerve-serenity-with-food",
+    "attribute": "WITH_FOOD",
+    "appliesTo": {
+      "productId": "nerve-serenity"
+    },
+    "severity": "consideration",
+    "explanation": {
+      "en": "Suggested use on the label: “Take with a meal.”",
+      "fr": "Usage suggéré sur l’étiquette : « Prendre avec un repas. »"
+    },
+    "evidenceUrl": "https://newrootsherbal.com/shop/nerve-serenity",
+    "reviewStatus": "unreviewed",
+    "lastReviewed": null,
+    "reviewedBy": null
+  },
+  {
     "id": "rule-new-roots-essence-morning",
     "attribute": "MORNING",
     "appliesTo": {
@@ -2006,6 +2022,22 @@
       "fr": "Usage suggéré sur l’étiquette : « Prendre avec un repas fournissant des protéines. »"
     },
     "evidenceUrl": "https://newrootsherbal.com/shop/sod",
+    "reviewStatus": "unreviewed",
+    "lastReviewed": null,
+    "reviewedBy": null
+  },
+  {
+    "id": "rule-saw-palmetto-320mg-with-food",
+    "attribute": "WITH_FOOD",
+    "appliesTo": {
+      "productId": "saw-palmetto-320mg"
+    },
+    "severity": "consideration",
+    "explanation": {
+      "en": "Suggested use on the label: “Take with food to minimize gastric disturbance.”",
+      "fr": "Usage suggéré sur l’étiquette : « Prendre avec de la nourriture pour minimiser les troubles gastriques. »"
+    },
+    "evidenceUrl": "https://newrootsherbal.com/shop/saw-palmetto-320mg",
     "reviewStatus": "unreviewed",
     "lastReviewed": null,
     "reviewedBy": null
